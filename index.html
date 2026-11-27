@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skillora – How to Learn Any New Skill: Deliberate Practice, Feedback and Steady Progress</title>
+<meta name="description" content="Skillora is an educational guide to building new skills: breaking a skill into parts, practising deliberately, getting feedback, handling plateaus and staying motivated, for hobbies, study and everyday life.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AF%3C/text%3E%3C/svg%3E">
+<style>
+:root{--cob:#1d4ed8;--cob2:#1639a8;--mint:#bff5df;--mint2:#e6fbf3;--ink:#0f172a;--bg:#f8fafc;--mut:#526077;--w:#fff;--line:#dbe3ef;--amber:#ffb703}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.76;font-size:17.5px}
+h1,h2,h3,.btn,.tag,.n{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+a{color:var(--cob)}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 26px}
+header{background:var(--ink);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:14px;padding-bottom:14px}
+.logo{font:900 25px 'Segoe UI',Arial,sans-serif;color:#fff;text-decoration:none;letter-spacing:-.5px}
+.logo b{color:var(--mint)}
+nav a{color:#b7c4dc;text-decoration:none;margin-left:21px;font-size:14.5px}
+nav a:hover{color:#fff}
+.hero{position:relative;background:#16213f url('https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1800&q=70') center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(15,23,42,.94) 42%,rgba(29,78,216,.45))}
+.hero .wrap{position:relative;padding-top:112px;padding-bottom:104px}
+.tag{display:inline-block;background:var(--mint);color:#063d2a;font-weight:800;font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;padding:6px 14px;border-radius:4px;margin-bottom:20px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.1;color:#fff;max-width:780px;margin-bottom:20px;letter-spacing:-1px}
+h1 em{font-style:normal;color:var(--mint)}
+.hero p{max-width:600px;font-size:19.5px;color:#d1dcf2;margin-bottom:30px}
+.btn{display:inline-block;background:var(--mint);color:#063d2a;text-decoration:none;font-weight:800;padding:14px 30px;border-radius:6px;font-size:16px}
+.btn:hover{background:#d6fbeb}
+section{padding:78px 0}
+.white{background:var(--w)}
+.mint{background:var(--mint2)}
+.cob{background:var(--cob);color:#dbe6ff}
+.cob h2,.cob h3{color:#fff}
+h2{font-size:clamp(27px,3.3vw,37px);line-height:1.2;color:var(--ink);margin-bottom:18px;letter-spacing:-.5px}
+h3{font-size:19.5px;color:var(--cob);margin:4px 0 8px}
+.lead{max-width:800px;color:var(--mut);font-size:19px;margin-bottom:34px}
+.cob .lead{color:#cbd9ff}
+p+p{margin-top:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.duo img{width:100%;height:420px;object-fit:cover;border-radius:10px;background:#c9d4ea;border-left:10px solid var(--cob)}
+.duo.rev img{order:-1;border-left:0;border-right:10px solid var(--mint)}
+.cycle{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cy{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:22px 18px}
+.cy .n{display:block;font-size:30px;font-weight:900;color:var(--mint);line-height:1;margin-bottom:8px}
+.cy p{font-size:15.3px;color:#d2defd;line-height:1.65}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.bx{background:var(--w);border:1px solid var(--line);border-radius:12px;padding:28px;box-shadow:0 4px 16px rgba(15,23,42,.06)}
+.bx.g{border-top:6px solid #10b981}.bx.b{border-top:6px solid var(--amber)}
+.bx p{font-size:16.2px;color:var(--mut);line-height:1.7}
+.obs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ob{background:var(--w);border:1px solid var(--line);border-left:6px solid var(--cob);border-radius:10px;padding:26px}
+.ob p{font-size:16px;color:var(--mut);line-height:1.7}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.gal img{width:100%;height:220px;object-fit:cover;border-radius:10px;background:#c9d4ea}
+.plan{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 40px}
+.pl{display:flex;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.pl i{flex:0 0 34px;height:34px;border-radius:8px;background:var(--cob);color:#fff;font:800 15px Arial,sans-serif;font-style:normal;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.pl p{font-size:16.3px;color:var(--mut);line-height:1.7;margin:0}
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:var(--w);border:1px solid var(--line);border-left:5px solid var(--cob);border-radius:8px;padding:17px 22px;margin-bottom:13px}
+.faq summary{cursor:pointer;font:700 17.5px 'Segoe UI',Arial,sans-serif;color:var(--ink)}
+.faq p{margin-top:11px;color:var(--mut);font-size:16.3px}
+.disc{background:#fff8e1;border:1px solid #ecd9a0;border-radius:10px;padding:28px 30px}
+.disc h2{font-size:23px;margin-bottom:10px}
+.disc p{font-size:15.8px;color:#4a4326;line-height:1.7}
+footer{background:#0a1022;color:#9fb0cd;padding:46px 0 30px;font-size:15px}
+footer a{color:#e6eeff;margin-right:20px}
+footer p{margin-top:14px;max-width:900px;line-height:1.6}
+@media(max-width:1000px){.duo,.cycle,.two,.obs,.gal,.plan{grid-template-columns:1fr}.duo img{height:280px}.duo.rev img{order:0}section{padding:54px 0}nav a{margin:0 14px 0 0}.hero .wrap{padding-top:64px;padding-bottom:60px}.hero:before{background:rgba(15,23,42,.85)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Skill<b>ora</b></a>
+<nav><a href="#why">Why skills</a><a href="#cycle">Learning cycle</a><a href="#practice">Practice</a><a href="#plateau">Plateaus</a><a href="#plan">Weekly plan</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="top">
+
+<div class="hero"><div class="wrap">
+<span class="tag">A Skill-Building Guide</span>
+<h1>Skillora: Learn Any New Skill With <em>Practice That Works</em></h1>
+<p>Whether it is an instrument, drawing, cooking or a school subject, skills grow in similar ways. Skillora explains how to break a skill into parts, practise deliberately, use feedback and keep going when progress slows.</p>
+<a class="btn" href="#why">Start Learning</a>
+</div></div>
+
+<section class="white" id="why"><div class="wrap duo">
+<div>
+<h2>Skills Are Built, Not Born</h2>
+<p>It is easy to look at someone who plays music beautifully or draws with ease and assume they were simply gifted. In reality, most skills are built through many hours of focused practice, trial and error, and learning from mistakes.</p>
+<p>This is good news. It means that almost anyone can improve at something they care about, provided they practise in a smart way. Time alone is not enough: doing the same thing repeatedly without a goal often leads to little improvement.</p>
+<p>Skillora is a general guide to practising effectively. It is written for hobbyists, students and curious beginners, and it does not promise quick results, only a clearer path.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=70" alt="Hands painting on a canvas with bright colours" width="1000" height="420" loading="lazy">
+</div></section>
+
+<section class="cob" id="cycle"><div class="wrap">
+<h2>The Five-Step Learning Cycle</h2>
+<p class="lead">Most effective learning follows a repeating loop. Each pass makes you a little better.</p>
+<div class="cycle">
+<div class="cy"><span class="n">1</span><h3>Choose a Target</h3><p>Pick a specific, achievable goal, such as playing one song or drawing a face from a photo.</p></div>
+<div class="cy"><span class="n">2</span><h3>Break It Down</h3><p>Split the skill into smaller parts you can practise one at a time.</p></div>
+<div class="cy"><span class="n">3</span><h3>Practise Deliberately</h3><p>Work on the hardest part with full attention, slightly beyond your comfort zone.</p></div>
+<div class="cy"><span class="n">4</span><h3>Get Feedback</h3><p>Find out what is working and what is not, from a teacher, peer, recording or your own review.</p></div>
+<div class="cy"><span class="n">5</span><h3>Reflect and Adjust</h3><p>Decide what to change next time, then start the cycle again.</p></div>
+</div>
+</div></section>
+
+<section class="white" id="practice"><div class="wrap">
+<h2>Two Kinds of Practice</h2>
+<p class="lead">Not all practice is equal. Knowing the difference helps you use your time well.</p>
+<div class="two">
+<div class="bx b"><h3>Casual Repetition</h3><p>Doing what you already know how to do, over and over. It feels comfortable and can be enjoyable, but it often keeps you at the same level because it does not challenge you.</p></div>
+<div class="bx g"><h3>Deliberate Practice</h3><p>Focusing on a specific weakness, working at the edge of your ability and checking results. It requires concentration and can feel harder, which is a sign that you are stretching and improving.</p></div>
+</div>
+<div class="gal">
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="A neat desk with notes and a laptop" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" alt="A group of people learning together around a table" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="A person studying with a laptop and notebook" width="800" height="220" loading="lazy">
+</div></div></section>
+
+<section class="mint" id="plateau"><div class="wrap">
+<h2>Getting Past Common Obstacles</h2>
+<p class="lead">Almost every learner meets these challenges. They are normal, and they can be managed.</p>
+<div class="obs">
+<div class="ob"><h3>The Plateau</h3><p>Progress sometimes seems to stop for a while. Try changing your practice, such as slower speed, new material or a different focus, and give your brain time to consolidate what it has learned.</p></div>
+<div class="ob"><h3>Perfectionism</h3><p>Waiting until you can do something perfectly often means never starting. Aim for "good enough to improve" and treat early attempts as drafts.</p></div>
+<div class="ob"><h3>Low Motivation</h3><p>Motivation rises and falls. Build a small routine, make practice easy to begin and celebrate small wins, so that you keep going on less inspired days.</p></div>
+<div class="ob"><h3>Comparing Yourself</h3><p>Other people's finished results hide their long preparation. Compare yourself with your own past progress instead.</p></div>
+<div class="ob"><h3>Too Much Too Soon</h3><p>Trying to learn everything at once leads to overload. Focus on one or two things at a time and add more gradually.</p></div>
+<div class="ob"><h3>Lack of Feedback</h3><p>Without feedback, mistakes can become habits. Recordings, checklists, classes, mentors or online communities can help.</p></div>
+</div></div></section>
+
+<section class="white" id="plan"><div class="wrap duo rev">
+<img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1000&q=70" alt="A guitar being practised in a bright room" width="1000" height="420" loading="lazy">
+<div>
+<h2>A Simple Weekly Practice Plan</h2>
+<div class="plan" style="grid-template-columns:1fr;margin-top:12px">
+<div class="pl"><i>1</i><p><strong>Pick one focus.</strong> Choose a single skill or sub-skill for the week.</p></div>
+<div class="pl"><i>2</i><p><strong>Schedule short sessions.</strong> Three to five sessions of 20 to 40 minutes are often easier to keep than one long one.</p></div>
+<div class="pl"><i>3</i><p><strong>Warm up, then stretch.</strong> Begin with something familiar, then spend most of the time on the difficult part.</p></div>
+<div class="pl"><i>4</i><p><strong>Record or review.</strong> Capture a short clip or note what happened, so you can see real progress.</p></div>
+<div class="pl"><i>5</i><p><strong>End with a mini project.</strong> Apply your practice to something small that you can share or finish.</p></div>
+</div>
+</div></div></section>
+
+<section class="mint" id="faq"><div class="wrap faq">
+<h2 style="text-align:center">Frequently Asked Questions</h2>
+<details><summary>What is Skillora?</summary><p>Skillora is an informational website that provides general guidance on learning and practising new skills. It is not a school, training provider or certification body.</p></details>
+<details><summary>How long does it take to learn a new skill?</summary><p>It depends on the skill, your starting point and how you practise. Regular, focused practice over weeks and months usually brings visible progress.</p></details>
+<details><summary>How often should I practise?</summary><p>Frequent short sessions are often more effective than rare long ones. Choose a schedule you can realistically maintain.</p></details>
+<details><summary>Do I need a teacher?</summary><p>Not always, but feedback from a teacher, mentor or community can speed up progress and help you avoid bad habits.</p></details>
+<details><summary>Can I learn several skills at once?</summary><p>Yes, but progress is usually faster when you focus on one or two at a time, especially at the beginning.</p></details>
+<details><summary>Does Skillora sell courses, certificates or coaching?</summary><p>No. This page is an educational guide only and does not sell courses, certificates or services.</p></details>
+</div></section>
+
+<section class="white"><div class="wrap"><div class="disc" id="disclaimer"><h2>Disclaimer</h2>
+<p>The information on this page is provided for general educational and informational purposes only. Progress in any skill varies with the individual, the skill, time, effort and circumstances, and Skillora makes no guarantee of any level of ability, qualification, employment or income. Nothing here is professional educational, career, medical or coaching advice. Take care to practise safely, particularly with physical activities or equipment, and follow the guidance of qualified instructors where appropriate. Images are used for illustration only. Any third-party names mentioned belong to their respective owners. You use this information at your own discretion and risk. Please also read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p></div></div></section>
+</main>
+<footer><div class="wrap"><strong style="color:#fff;font-size:20px">Skillora</strong>
+<p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="#disclaimer">Disclaimer</a></p>
+<p>&copy; 2026 Skillora. All rights reserved. This website provides general educational information about learning skills and does not sell products or services.</p></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Skillora – How to Learn Any New Skill","description":"Educational guide to deliberate practice, feedback, overcoming plateaus and weekly practice planning.","inLanguage":"en"}</script>
+</body></html>
